@@ -45,5 +45,4 @@ Service layer that handles input/output between the user and the `LogManager`.
 - `WellnessTracker` uses `LogManager`
 - `LogManager` manages a collection of `WellnessLog` instances
 
-
-![DomainModel](https://github.com/user-attachments/assets/4a67702c-4432-44d8-a8dd-1a611ff53cc3)
+![DomainModel](https://github.com/user-attachments/assets/307f8eb7-7422-4a21-99ed-1459394d9500)
