@@ -79,10 +79,4 @@ Example:
 - ✅ Respond within 2 seconds (Non-functional - Medium)
 - ✅ User can view all past logs (Functional - Medium)
 
----
 
-## 🧩 Prototype (Optional)
-
-> *(Create a simple console UI sketch using [Excalidraw](https://excalidraw.com/) and upload it as an image to a new Wiki page called “Prototype”)*
-
-Example:
