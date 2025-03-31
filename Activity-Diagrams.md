@@ -33,3 +33,4 @@ This page contains the activity diagrams representing how users interact with th
 4. Else → display all logs with mood, sleep, etc.
 5. Return to main menu
 
+![View All Logs Diagram](https://github.com/user-attachments/assets/91131a33-8490-4dbd-b1b6-d8c18ad8f68e)
