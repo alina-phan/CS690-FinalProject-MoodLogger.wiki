@@ -40,4 +40,5 @@ The system is a **.NET 8 console-based application** structured in three main la
 
 ## 📐 Architecture Diagram
 
+![Architecture Diagram](https://github.com/user-attachments/assets/aab7a0c6-a8a5-49b8-9df1-712c80d3581a)
 
