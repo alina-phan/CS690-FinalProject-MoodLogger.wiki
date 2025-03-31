@@ -18,7 +18,7 @@ This page contains the activity diagrams representing how users interact with th
 7. System saves entry
 8. System confirms log saved
 
-
+![Log Entry Diagram](https://github.com/user-attachments/assets/4e983576-337d-463b-8fb5-a0529967dddd)
 
 ---
 
