@@ -46,3 +46,4 @@ Service layer that handles input/output between the user and the `LogManager`.
 - `LogManager` manages a collection of `WellnessLog` instances
 
 
+![DomainModel](https://github.com/user-attachments/assets/4a67702c-4432-44d8-a8dd-1a611ff53cc3)
