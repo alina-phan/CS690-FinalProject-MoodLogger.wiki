@@ -1,9 +1,10 @@
-### Deployment Instructions 📦 
+Welcome to **Emma’s Wellness Tracker**, a console-based application designed to help users track their daily mood, sleep patterns, activities, food intake, and the weather’s influence on emotional well-being. This guide walks you through the application's features and how to use them effectively.
+
+### System Requirements 🧰 
 
 **Pre-requisites**:
-
 * [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
-
+* A terminal or console environment (PowerShell, Bash, etc.)
 * Git (to clone the repository)
 
 **Steps**:
