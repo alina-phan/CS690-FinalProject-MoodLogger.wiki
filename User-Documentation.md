@@ -85,6 +85,7 @@ What is the weather like today?
 4. Snowy
 ```
 
+
 ### View Wellness Trends 📊 
 
 This feature summarizes the data you've entered. You'll see trends like:
@@ -96,9 +97,11 @@ This feature summarizes the data you've entered. You'll see trends like:
 Data is pulled from logs and displayed in a readable format.
 
 
+
 ### Data Storage 💾 
 * All entries are stored in text files (data/ folder).
 * You can review them manually if needed, or extend them for analysis.
+
 
 
 ### Tips for Best Use ✅
