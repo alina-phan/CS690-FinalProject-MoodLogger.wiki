@@ -20,3 +20,32 @@ dotnet build
 ```
 dotnet run
 ```
+
+🗂️ Main Features
+
+When you launch the app, you'll be guided through a menu to select different actions.
+
+**1. Mood Logging**
+
+* Select the Mood Logging option.
+
+* You'll be asked to rate your current mood (e.g., from 1 to 5).
+
+* Your response will be saved with the current date and time.
+
+Sample Prompt:
+```
+How are you feeling today? (1 = bad, 5 = great):
+```
+
+**2. Sleep Logging**
+
+* Input how many hours you slept the night before.
+
+* The app will store the entry for pattern analysis.
+
+Sample Prompt:
+```
+How many hours did you sleep last night?
+```
+
