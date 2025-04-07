@@ -7,6 +7,8 @@ Welcome to **Emma’s Wellness Tracker**, a console-based application designed t
 * A terminal or console environment (PowerShell, Bash, etc.)
 * Git (to clone the repository)
 
+
+** Running The Application 🚀
 **Steps**:
 1. Clone the repository:
 ```
@@ -21,6 +23,10 @@ dotnet build
 ```
 dotnet run
 ```
+
+## Navigation Guide 🧭
+After launching, you'll be greeted with a simple, clean menu. Use the arrow keys to move between options and Enter to select.
+
 
 ### Main Features 🗂️ 
 
