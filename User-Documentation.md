@@ -51,9 +51,9 @@ How many hours did you sleep last night?
 **3. Activity Logging**
 
 * Log key activities such as:
-> Exercise
-> Screen time
-> Skipping a workout
+* * Exercise
+* * Screen time
+* * Skipping a workout
 
 * The system may allow multiple entries in a session.
 
