@@ -13,6 +13,10 @@ git clone https://github.com/alina-phan/CS690-Emma-Wellness-Tracker.git
 cd CS690-Emma-Wellness-Tracker
 ```
 2. Build the project
-```dotnet build``` 
+```
+dotnet build
+``` 
 3. Run the application:
-```dotnet run```
+```
+dotnet run
+```
