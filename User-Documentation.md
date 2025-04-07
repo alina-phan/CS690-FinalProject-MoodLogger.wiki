@@ -99,3 +99,12 @@ Data is pulled from logs and displayed in a readable format.
 ### Data Storage 💾 
 * All entries are stored in text files (data/ folder).
 * You can review them manually if needed, or extend them for analysis.
+
+
+### Tips for Best Use ✅
+
+* Use the app daily for consistent tracking.
+
+* Try to enter data at the same time each day (e.g., evening).
+
+* If you skip a day, no problem! Just pick it up again the next time.
