@@ -7,5 +7,6 @@ Pre-requisites:
     Git (to clone the repository)
 
 Steps:
-
-    Clone the repository:
+1. Clone the repository:
+`git clone https://github.com/alina-phan/CS690-Emma-Wellness-Tracker.git`
+`cd CS690-Emma-Wellness-Tracker`
