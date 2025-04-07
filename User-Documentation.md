@@ -50,14 +50,37 @@ How many hours did you sleep last night?
 ```
 **3. Activity Logging**
 
-* Log key activities such as:
-* * Exercise
-* * Screen time
-* * Skipping a workout
+Log key activities such as:
+* Exercise
+* Screen time
+* Skipping a workout
 
-* The system may allow multiple entries in a session.
+The system may allow multiple entries in a session.
 
 Sample Prompt:
 ```
 Enter today's main activity (type 'done' to finish):
+```
+**4. Food Logging**
+
+* Record your meals/snacks to understand how food influences your mood.
+* You can log items like "salad", "junk food", or "coffee".
+
+Sample Prompt:
+```
+What did you eat today? (type 'done' to finish):
+```
+**5. Weather Logging**
+
+* Select current weather conditions (e.g., sunny, cloudy, rainy).
+
+*     This helps link external conditions to emotional changes.
+
+Sample Prompt:
+```
+What is the weather like today?
+1. Sunny
+2. Cloudy
+3. Rainy
+4. Snowy
 ```
