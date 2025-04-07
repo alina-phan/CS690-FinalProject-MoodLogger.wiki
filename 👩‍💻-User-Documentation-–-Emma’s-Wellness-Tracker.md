@@ -111,10 +111,18 @@ Data is pulled from logs and displayed in a readable format.
 
 
 
-# Tips for Best Use ✅
+# Tips for Best Use 💡
 
 * Use the app daily for consistent tracking.
 
 * Try to enter data at the same time each day (e.g., evening).
 
 * If you skip a day, no problem! Just pick it up again the next time.
+
+
+# Troubleshooting 🛠 
+*  App won’t run? Make sure you have the correct **.NET SDK** installed:
+```
+dotnet --version
+```
+* Accidental Input? No problem. Just restart the app and re-log that day.
