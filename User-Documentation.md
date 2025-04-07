@@ -8,5 +8,5 @@ Pre-requisites:
 
 Steps:
 1. Clone the repository:
-`git clone https://github.com/alina-phan/CS690-Emma-Wellness-Tracker.git`
-`cd CS690-Emma-Wellness-Tracker`
+```git clone https://github.com/alina-phan/CS690-Emma-Wellness-Tracker.git
+cd CS690-Emma-Wellness-Tracker```
