@@ -59,8 +59,11 @@ How many hours did you sleep last night?
 
 Log key activities such as:
 * Exercise
+
 * Screen time
+
 * Skipping a workout
+
 
 The system may allow multiple entries in a session.
 
@@ -68,6 +71,7 @@ Sample Prompt:
 ```
 Enter today's main activity (type 'done' to finish):
 ```
+
 **4. Food Logging**
 
 * Record your meals/snacks to understand how food influences your mood.
@@ -78,10 +82,10 @@ Sample Prompt:
 What did you eat today? (type 'done' to finish):
 ```
 **5. Weather Logging**
-
+Log current weather conditions to correlate with mood.
 * Select current weather conditions (e.g., sunny, cloudy, rainy).
 
-*     This helps link external conditions to emotional changes.
+* This helps link external conditions to emotional changes.
 
 Sample Prompt:
 ```
@@ -98,7 +102,9 @@ What is the weather like today?
 This feature summarizes the data you've entered. You'll see trends like:
 
 * Mood changes over the week
+
 * Sleep averages
+
 * Common weather patterns affecting mood
 
 Data is pulled from logs and displayed in a readable format.
@@ -106,8 +112,11 @@ Data is pulled from logs and displayed in a readable format.
 
 
 # Data Storage 💾 
-* All entries are stored in text files (data/ folder).
-* You can review them manually if needed, or extend them for analysis.
+* All entries are saved to text files located in the data/ directory.
+
+* You can manually view or back up these logs.
+
+* Data is persistent between sessions.
 
 
 
