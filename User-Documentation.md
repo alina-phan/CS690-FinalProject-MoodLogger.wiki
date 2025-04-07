@@ -1,4 +1,4 @@
-📦 Deployment Instructions
+📦 ### Deployment Instructions
 
 **Pre-requisites**:
 
@@ -21,7 +21,7 @@ dotnet build
 dotnet run
 ```
 
-🗂️ Main Features
+🗂️ ### Main Features
 
 When you launch the app, you'll be guided through a menu to select different actions.
 
