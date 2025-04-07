@@ -84,3 +84,13 @@ What is the weather like today?
 3. Rainy
 4. Snowy
 ```
+
+### View Wellness Trends 📊 
+
+This feature summarizes the data you've entered. You'll see trends like:
+
+* Mood changes over the week
+* Sleep averages
+* Common weather patterns affecting mood
+
+Data is pulled from logs and displayed in a readable format.
