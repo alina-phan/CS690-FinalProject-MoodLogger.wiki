@@ -44,16 +44,22 @@ This guide explains how to run the CS690 Final Project – **MoodLogger** – as
 * Right-click the app → Open
 * Click “Open Anyway”
 
-🔍 What This App Tracks
+# 🔍 What This App Tracks
 
-    Mood
-
-    Sleep
-
-    Food
-
-    Physical activity
-
-    Weather
+1. Mood
+2. Sleep
+3. Food
+4. Physical activity
+5. Weather
 
 All entries are saved locally to logs.json
+
+# 🧪 Want to Build from Source?
+```git clone https://github.com/alina-phan/CS690-FinalProject-MoodLogger.git
+cd CS690-FinalProject-MoodLogger/MoodLoggerProject/MoodLogger
+dotnet run```
+For issues, visit the [Issues tab](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/issues)
+
+
+
+
