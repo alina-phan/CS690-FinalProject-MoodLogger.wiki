@@ -1,67 +1,41 @@
-This page explains how to run the CS690 Final Project – **MoodLogger** – as a standalone, self-contained application on Windows. No additional setup or installation is required.
+This guide explains how to run the CS690 Final Project – **MoodLogger** – as a self-contained application on Windows and macOS.
 
 ---
 
-## 📦 Download the Release Build
+## 📦 Download the Latest Release
 
-👉 [Download the latest release (v1.0.0)](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/releases/latest)
+👉 [Get the latest version from GitHub Releases](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/releases/latest)
 
 ---
 
 ## 💻 System Requirements
 
+### Windows
 - Windows 10 or 11 (64-bit)
-- No .NET SDK or runtime installation required
-- ~30 MB free space to extract the files
+- No .NET SDK required
+- ~30 MB free space
+
+### macOS
+- macOS 11+ on Apple Silicon (M1, M2, M3)
+- No .NET SDK required
+- Terminal access for first-time run (Gatekeeper)
 
 ---
 
 ## 🧰 Installation Steps
 
-1. Download the ZIP file from the [GitHub Releases page](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/releases/latest)
-2. Extract the contents to any folder on your system
-3. Open the folder and double-click:
+### ✅ Windows Instructions
 
-    ```bash
-    MoodLogger.exe
-    ```
+1. Download `EmmaWellnessTracker-win-x64.zip` from the [releases page](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/releases)
+2. Extract all files
+3. Double-click `MoodLogger.exe` to launch the app
 
-✅ The app will launch in your terminal and begin logging based on your input.
+### 🍎 macOS Instructions
 
----
+1. Download `MoodLogger-macOS-AppleSilicon-v1.0.0.zip`
+2. Extract the archive
+3. Open Terminal, navigate to the folder, and run:
 
-## 🔍 What This App Does
-
-Emma's Wellness Tracker helps users log and reflect on:
-
-- Mood  
-- Sleep  
-- Food  
-- Physical activity  
-- Weather conditions  
-
-📁 All entries are saved locally to `logs.json`
-
----
-
-## 📝 Troubleshooting
-
-- **Nothing happens when I click the .exe?**  
-  Try right-clicking → “Run as Administrator”
-
-- **Blocked by Windows Defender?**  
-  Click “More Info” → “Run Anyway” (this happens for unsigned apps)
-
----
-
-## 🧪 Want to Build It Yourself?
-
-If you'd rather run the app from source code:
-
-```bash
-git clone https://github.com/alina-phan/CS690-FinalProject-MoodLogger.git
-cd CS690-FinalProject-MoodLogger/MoodLoggerProject/MoodLogger
-dotnet run
-```
-Have questions or run into issues?
-Please open a [GitHub Issue](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/issues).
+   ```bash
+   chmod +x MoodLogger
+   ./MoodLogger
