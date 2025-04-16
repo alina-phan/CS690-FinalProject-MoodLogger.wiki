@@ -59,7 +59,3 @@ All entries are saved locally to logs.json
 cd CS690-FinalProject-MoodLogger/MoodLoggerProject/MoodLogger
 dotnet run```
 For issues, visit the [Issues tab](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/issues)
-
-
-
-
