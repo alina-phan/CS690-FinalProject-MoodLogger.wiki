@@ -1,13 +1,4 @@
-📋 Suggested “Issue Overview” Page (to put in Wiki or README)
-🔧 Functional Features (Implemented via Issues)
-Feature	Description	Status	Labels
-Mood Logging	Users can log mood for the day	✅ Closed	Functional, High Priority
-Sleep Logging	Track sleep hours	✅ Closed	Functional, Sleep Logging
-Daily Activities	Track daily activities	✅ Closed	Functional, Activity Logging
-Food Intake	Log food consumption	✅ Closed	Functional, Food Logging
-Weather Logging	Record weather conditions	✅ Closed	Functional, Weather Logging
-View Past Logs	Review historical data	✅ Closed	Functional, View Trends
-Data Persistence	Store logs between sessions	✅ Closed	a# 📋 Issue Tracker Summary
+# 📋 Issue Tracker Summary
 
 This page summarizes all completed issues tracked during the development of the **CS690 Final Project: MoodLogger**. Each entry represents a functionality or requirement fulfilled through closed GitHub Issues.
 
@@ -47,18 +38,7 @@ This page summarizes all completed issues tracked during the development of the 
 
 ### ✅ Notes
 
-- All issues were created, tracked, and closed by [@alina-phan](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/issues).
+- All issues were created, tracked, and closed by [@alina-phan](https://github.com/alina-phan).
 - This list supports traceability and demonstrates how the project met both functional and non-functional requirements through structured development phases.
 
 ---
-Functional, High Priority
-⚙️ Non-Functional Features
-Feature	Description	Status	Labels
-Startup Performance	Respond in under 2 seconds	✅ Closed	Non-Functional, Medium Priority
-Modular Structure	Code organized in modules	✅ Closed	Non-Functional, High Priority
-GitIgnore	Ignore .txt/.csv log files	✅ Closed	Non-Functional, Low Priority
-
-🧪 Testing & Infrastructure
-Feature	Description	Status	Labels
-Unit Testing	Core methods covered by tests	✅ Closed	Unit-Test
-Deployment.md	Clear deployment instructions	✅ Added	Documentation
