@@ -29,7 +29,7 @@ dotnet add MoodLogger.Tests package xunit.runner.visualstudio
 **3. Run Tests**
 From the root:
 ```
-dotnet test MoodLogger.Tests/MoodLogger.Tests.csproj
+dotnet test MoodLoggerProject.sln
 ```
 Or from within the test folder:
 ```
@@ -37,27 +37,37 @@ cd MoodLogger.Tests
 dotnet test
 ```
 
-
-# 🧪 Test Coverage
+# 🧪 Test Coverage Summary
 ### 🔹 LogManagerTests.cs
 
-Tests for the LogManager class in MoodLogger.Data.
+Tests for the LogManager class that handles reading and writing logs to file.
+
+
+```
 [Fact]
 public void AddLog_ShouldAddLogToList()
-```
 {
-    var logManager = new LogManager();
-    var log = new WellnessLog { Mood = "Happy", SleepHours = "7" };
-    
-    logManager.AddLog(log);
-    var logs = logManager.GetAllLogs();
+    var log = new WellnessLog
+    {
+        Mood = "Happy",
+        SleepHours = "8",
+        Activities = "Walk",
+        Food = "Salad",
+        Weather = "Sunny"
+    };
 
-    Assert.Contains(logs, l => l.Mood == "Happy" && l.SleepHours == "7");
+    var manager = new LogManager("test-logs.json");
+    manager.AddLog(log);
+    var logs = manager.GetAllLogs();
+
+    Assert.Single(logs);
+    Assert.Equal("Happy", logs[0].Mood);
 }
-```
-* ✅ Verifies logs are added and retrieved correctly
 
-* 🧩 Uses in-memory list (not dependent on external files)
+```
+* ✅ Uses a test-only file (test-logs.json)
+* ✅ Automatically deletes test files after each test
+* ✅ Prevents corruption of real user data
 
 
 ### 🔹 WellnessTrackerTests.cs
@@ -67,7 +77,7 @@ Tests integration between WellnessTracker and LogManager.
 [Fact]
 public void AddLog_ThroughWellnessTracker_ShouldAppearInLogManager()
 {
-    var logManager = new LogManager();
+    var logManager = new LogManager("test-logs.json");
     var tracker = new WellnessTracker(logManager);
 
     var log = new WellnessLog
@@ -79,7 +89,7 @@ public void AddLog_ThroughWellnessTracker_ShouldAppearInLogManager()
         Weather = "Cloudy"
     };
 
-    logManager.AddLog(log);
+    tracker.AddLog(log);
     var logs = logManager.GetAllLogs();
 
     Assert.Single(logs);
@@ -87,10 +97,23 @@ public void AddLog_ThroughWellnessTracker_ShouldAppearInLogManager()
 }
 ```
 
+# ✅ Continuous Integration (CI)
+GitHub Actions runs all tests automatically on every push to main.
+CI Badge:
+![.NET Tests](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/actions/workflows/dotnet-test.yml/badge.svg?refresh=1)
+
+.github/workflows/dotnet-test.yml
+```
+- name: Run tests
+  run: dotnet test MoodLoggerProject.sln --no-build
+```
+
 # Future Improvements
 
-* ✅ Add file mocking using System.IO.Abstractions
+⏱ Add test coverage reports (e.g., [coverlet](https://github.com/coverlet-coverage/coverlet))
 
-* ✅ Refactor WellnessTracker for testable input
+✅ Fully isolate test data (no real file collisions)
 
-* ⏱ Add coverage reports using coverlet
+💡 Expand tests for UserInput, ConsoleUI, and error cases
+
+🔍 Introduce mocking framework for console I/O
