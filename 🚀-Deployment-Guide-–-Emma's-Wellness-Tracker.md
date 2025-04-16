@@ -39,3 +39,21 @@ This guide explains how to run the CS690 Final Project – **MoodLogger** – as
    ```bash
    chmod +x MoodLogger
    ./MoodLogger
+   ```
+4. If Gatekeeper blocks it:
+* Right-click the app → Open
+* Click “Open Anyway”
+
+🔍 What This App Tracks
+
+    Mood
+
+    Sleep
+
+    Food
+
+    Physical activity
+
+    Weather
+
+All entries are saved locally to logs.json
