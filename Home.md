@@ -64,7 +64,7 @@ Emma reviews previous logs to explore correlations (e.g., sleep vs. mood, food v
 
 ## 📌 Constraints
 
-- The system must use **.NET 8**
+- The system must use **.NET 9**
 - The system must have a **console-based user interface**
 
 ---
