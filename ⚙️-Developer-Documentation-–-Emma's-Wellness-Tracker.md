@@ -16,7 +16,7 @@ Emma's Wellness Tracker is a .NET 9 console application that allows users to log
 ---
 
 ## 🧪 Testing
-- **Framework**: xUnit with Coverlet for code coverage.
+- **Framework**: xUnit
 - **Test Files**: `LogManagerTests.cs`, `WellnessTrackerTests.cs`
 - **Run Command**:
   ```bash
@@ -29,7 +29,7 @@ Emma's Wellness Tracker is a .NET 9 console application that allows users to log
 ## 🚧 Known Limitations
 - Weather data is manually entered, not fetched from API.
 - No mood trend graphing or CSV export.
-- Input validation is minimal (happy path assumed).
+- Input validation is minimal (assumes correct user inputs).
 
 --- 
 
@@ -41,11 +41,14 @@ Emma's Wellness Tracker is a .NET 9 console application that allows users to log
 ## 🚀 Getting Started
 To run locally:
 ```bash
-cd MoodLoggerProject/MoodLogger
-dotnet run
+cd CS690-FinalProject-MoodLogger/MoodLoggerProject
+dotnet run --project MoodLogger.csproj
 ```
 To run tests:
 ```bash
 cd CS690-FinalProject-MoodLogger
 dotnet test
 ```
+
+## Alternative Option
+You can download prebuilt executables for Windows and macOS from the [GitHub Releases page](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/releases).
