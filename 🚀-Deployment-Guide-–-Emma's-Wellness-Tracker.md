@@ -2,9 +2,9 @@ This guide explains how to run the CS690 Final Project – **MoodLogger** – as
 
 ---
 
-## 📦 Download the Latest Release
+📥 Download the Latest Release
 
-👉 [Get the latest version from GitHub Releases](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/releases/latest)
+- [Get the latest version from GitHub Releases](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/releases)
 
 ---
 
@@ -24,18 +24,16 @@ This guide explains how to run the CS690 Final Project – **MoodLogger** – as
 
 ## 🧰 Installation Steps
 
-### ✅ Windows Instructions
+# ✅ Windows Instructions
+1. Download `windows.zip` from the [Releases](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/releases).
+2. Right-click > Extract All to unzip the folder.
+3. Open the extracted folder.
+4. Double-click `MoodLogger.exe` to launch the app!
 
-1. Download `EmmaWellnessTracker-win-x64.zip` from the [releases page](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/releases)
-2. Extract all files
-3. Double-click `MoodLogger.exe` to launch the app
-
-### 🍎 macOS Instructions
-
-1. Download `MoodLogger-macOS-AppleSilicon-v1.0.0.zip`
-2. Extract the archive
-3. Open Terminal, navigate to the folder, and run:
-
+# 🍎 macOS Instructions
+1. Download `mac.zip` from the [Releases](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/releases).
+2. Extract the archive (`Right-click > Open With > Archive Utility` or double-click).
+3. Open Terminal, navigate to the extracted folder, and run:
    ```bash
    chmod +x MoodLogger
    ./MoodLogger
@@ -52,10 +50,11 @@ This guide explains how to run the CS690 Final Project – **MoodLogger** – as
 4. Physical activity
 5. Weather
 
-All entries are saved locally to logs.json
+All entries are saved locally to `logs.json`
 
 # 🧪 Want to Build from Source?
 ```git clone https://github.com/alina-phan/CS690-FinalProject-MoodLogger.git
-cd CS690-FinalProject-MoodLogger/MoodLoggerProject/MoodLogger
-dotnet run```
-For issues, visit the [Issues tab](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/issues)
+cd CS690-FinalProject-MoodLogger/MoodLoggerProject
+dotnet run --project MoodLogger.csproj
+```
+Requires `.NET SDK 9.0` installed.
