@@ -114,7 +114,7 @@ Data is pulled from logs and displayed in a readable format.
 
 
 # Data Storage 💾 
-* All entries are saved to text files located in the data/ directory.
+* All entries are saved to text files located in the `logs.json` file.
 
 * You can manually view or back up these logs.
 
