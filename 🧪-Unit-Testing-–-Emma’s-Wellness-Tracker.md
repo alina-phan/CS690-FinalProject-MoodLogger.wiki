@@ -18,7 +18,7 @@ MoodLogger.Tests/
 **1. Add Project Reference**
 The test project references the main application code:
 ```
-dotnet add MoodLogger.Tests/MoodLogger.Tests.csproj reference MoodLoggerProject/MoodLogger/MoodLogger.csproj
+dotnet add MoodLogger.Tests/MoodLogger.Tests.csproj reference MoodLoggerProject/MoodLogger.csproj
 ```
 **2. Add Testing Framework**
 If not already installed, add xUnit:
@@ -63,9 +63,8 @@ public void AddLog_ShouldAddLogToList()
     Assert.Single(logs);
     Assert.Equal("Happy", logs[0].Mood);
 }
-
 ```
-* ✅ Uses a test-only file (test-logs.json)
+* ✅ Uses a test-only file (`test-logs.json`)
 * ✅ Automatically deletes test files after each test
 * ✅ Prevents corruption of real user data
 
@@ -98,22 +97,17 @@ public void AddLog_ThroughWellnessTracker_ShouldAppearInLogManager()
 ```
 
 # ✅ Continuous Integration (CI)
-GitHub Actions runs all tests automatically on every push to main.
-CI Badge:
-![.NET Tests](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/actions/workflows/dotnet-test.yml/badge.svg?refresh=1)
+GitHub Actions automatically runs all unit tests on every push to main.
+* `.github/workflows/dotnet-test.yml` runs:
+```
+dotnet test MoodLoggerProject.sln --no-build
+```
+CI Badge: 
+https://github.com/alina-phan/CS690-FinalProject-MoodLogger/actions/workflows/dotnet-test.yml/badge.svg?nocache=latest
 
-.github/workflows/dotnet-test.yml
-```
-- name: Run tests
-  run: dotnet test MoodLoggerProject.sln --no-build
-```
 
 # Future Improvements
 
 ⏱ Add test coverage reports (e.g., [coverlet](https://github.com/coverlet-coverage/coverlet))
 
 ✅ Fully isolate test data (no real file collisions)
-
-💡 Expand tests for UserInput, ConsoleUI, and error cases
-
-🔍 Introduce mocking framework for console I/O
