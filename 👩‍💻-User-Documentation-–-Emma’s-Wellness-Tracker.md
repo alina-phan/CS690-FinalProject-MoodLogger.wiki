@@ -1,31 +1,33 @@
 Welcome to **Emma’s Wellness Tracker**, a console-based application designed to help users track their daily mood, sleep patterns, activities, food intake, and the weather’s influence on emotional well-being. This guide walks you through the application's features and how to use them effectively.
 
-# System Requirements 🧰 
+## 🖥️ System Requirements
+You have two options:
+1. Download Prebuilt Binaries (Recommended)
+- No .NET SDK installation required.
+- Simply download and run from [GitHub Releases](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/releases).
 
-**Pre-requisites**:
-* [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
-* A terminal or console environment (PowerShell, Bash, etc.)
-* Git (to clone the repository)
+2. Build from Source
+- Install [.NET 9 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/9.0).
+- Terminal or Console environment (PowerShell, Bash, etc.)
+- Git (to clone the repository)
 
 
-# Running The Application 🚀
-**Steps**:
-1. Clone the repository:
+## Running The Application 🚀
+Option 1: Download Prebuilt
+- [Follow the Deployment Guide](https://github.com/alina-phan/CS690-FinalProject-MoodLogger/wiki/%F0%9F%9A%80-Deployment-Guide-%E2%80%93-Emma's-Wellness-Tracker) to download and run MoodLogger.exe (Windows) or MoodLogger (Mac).
+Option 2: Build from Source
 ```
-git clone https://github.com/alina-phan/CS690-Emma-Wellness-Tracker.git
-cd CS690-Emma-Wellness-Tracker
-```
-2. Build the project
-```
+git clone https://github.com/alina-phan/CS690-FinalProject-MoodLogger.git
+cd CS690-FinalProject-MoodLogger/MoodLoggerProject
 dotnet build
-``` 
-3. Run the application:
+dotnet run --project MoodLogger.csproj
 ```
-dotnet run
-```
+
 
 # Navigation Guide 🧭
-After launching, you'll be greeted with a simple, clean menu. Use the arrow keys to move between options and Enter to select.
+After launching, you'll be greeted with a clean menu.
+- Arrow keys: Move between options
+- Enter: Select
 
 
 # Main Features 🗂️ 
